@@ -29,3 +29,5 @@ Base Sepolia에서 0.01 테스트 USDC를 받는 가상 주문을 가정합니�
 | 지급을 완료한 주문에 오래된 웹훅이나 같은 웹훅이 다시 도착 | 최신 상태가 유지되며 지급 기록은 한 건입니다. |
 
 [공개 OpenAPI](https://api.0to1pay.com/openapi.json) · [호스팅 체크아웃 세션 생성](checkout-sessions.ko.md) · [서명 웹훅 검증과 1회 지급](payment-fulfillment.ko.md)
+
+[주문 불일치와 오래된 웹훅을 Python 예제로 재현하기](replay-checkout-fixture.ko.md)

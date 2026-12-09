@@ -36,3 +36,5 @@ Exercise one verified payment, a duplicate delivery, a second event about the sa
 0to1pay Sandbox can provide wallet checkout and payment events. The merchant app owns the credit ledger and credit issuance.
 
 [0to1pay Sandbox quickstart](https://0to1pay.com/docs/quickstart) · [Signed webhooks and fulfillment](payment-fulfillment.md) · [Payment reconciliation](payment-reconciliation.md)
+
+[Run the Python reconciliation and credit-grant fixture](replay-checkout-fixture.md)

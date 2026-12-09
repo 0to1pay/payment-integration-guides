@@ -36,3 +36,5 @@ WHERE account_id = 'buyer-fixture-01';
 0to1pay Sandbox에서는 지갑 결제창과 결제 이벤트를 체험할 수 있습니다. 크레딧 원장과 지급 로직은 가맹점 앱에서 관리합니다.
 
 [0to1pay Sandbox 시작하기](https://0to1pay.com/docs/quickstart?lang=ko) · [서명 웹훅과 상품 지급](payment-fulfillment.ko.md) · [주문과 결제 대사](payment-reconciliation.ko.md)
+
+[결제 대사와 크레딧 지급을 Python 예제로 재현하기](replay-checkout-fixture.ko.md)

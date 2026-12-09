@@ -29,3 +29,5 @@ Use a synthetic Base Sepolia order for 0.01 test USDC (`10000` atomic units at s
 | Older or repeated webhook after the eligible order was fulfilled | Preserve the newer state and leave the grant count at one. |
 
 [Public OpenAPI](https://api.0to1pay.com/openapi.json) · [Create a hosted checkout session](checkout-sessions.md) · [Verify a signed webhook and grant access once](payment-fulfillment.md)
+
+[Run a synthetic Python replay with an order mismatch and a stale callback](replay-checkout-fixture.md)
