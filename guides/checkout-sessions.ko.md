@@ -29,8 +29,8 @@ curl --fail-with-body "https://api.0to1pay.com/v1/payments/${PAYMENT_ID}" \
   -H "Authorization: Bearer ${ZERO_TO_ONE_PAY_API_KEY}"
 ```
 
-응답의 `funding_status`와 `decision.status`를 확인합니다. 결제 판단과 가맹점 주문 정책에 따라 지급을 진행합니다. 생성과 조회 요청은 모두 서버에서 실행하며, Go·Java·.NET·PHP 등 HTTPS 클라이언트를 지원하는 환경에서도 같은 흐름을 구현할 수 있습니다.
+응답의 `funding_status`와 `decision.status`를 확인합니다. Sandbox에서 정확한 금액을 결제한 경우에는 저장된 주문, 예상 체인·토큰을 결제 정보와 영수증에 대조합니다. 입금이 확인되고 지급할 수 있는 상태로 판단된 주문만 가맹점 정책에 따라 처리합니다. 그 외 결과는 필요에 따라 대기 또는 검토로 보냅니다. 생성과 조회 요청은 모두 서버에서 실행하며, Go·Java·.NET·PHP 등 HTTPS 클라이언트를 지원하는 환경에서도 같은 흐름을 구현할 수 있습니다.
 
-[0to1pay OpenAPI 명세](https://api.0to1pay.com/openapi.json) · [Python SDK](https://pypi.org/project/0to1pay/) · [가맹점 Sandbox 설정](https://0to1pay.com/merchant?lang=ko) · [결제 확인 후 접근 권한이나 크레딧 지급하기](payment-fulfillment.ko.md)
+[결제 상태와 영수증](https://0to1pay.com/docs/lifecycle?lang=ko) · [0to1pay OpenAPI 명세](https://api.0to1pay.com/openapi.json) · [Python SDK](https://pypi.org/project/0to1pay/) · [가맹점 Sandbox 설정](https://0to1pay.com/merchant?lang=ko) · [결제 확인 후 접근 권한이나 크레딧 지급하기](payment-fulfillment.ko.md)
 
 [Express 예제 (ZIP)](https://0to1pay.com/examples/express.zip) · [FastAPI 예제 (ZIP)](https://0to1pay.com/examples/fastapi.zip)

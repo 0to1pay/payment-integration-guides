@@ -29,8 +29,8 @@ curl --fail-with-body "https://api.0to1pay.com/v1/payments/${PAYMENT_ID}" \
   -H "Authorization: Bearer ${ZERO_TO_ONE_PAY_API_KEY}"
 ```
 
-Read `funding_status` and `decision.status` from the response. Use the payment decision and your order policy to determine whether fulfillment can proceed. Keep both HTTPS calls on your backend. These requests can also be implemented with an HTTP client in Go, Java, .NET, PHP, or another server environment.
+Read `funding_status` and `decision.status` from the response. For an exact-amount Sandbox payment, first match the saved order and intended network and asset against the provider's payment and receipt. A funded payment with an eligible decision can proceed under your order policy. Keep other outcomes pending or route them to review as appropriate. Keep both HTTPS calls on your backend. These requests can also be implemented with an HTTP client in Go, Java, .NET, PHP, or another server environment.
 
-[0to1pay OpenAPI reference](https://api.0to1pay.com/openapi.json) · [Python SDK](https://pypi.org/project/0to1pay/) · [Merchant Sandbox setup](https://0to1pay.com/merchant) · [Grant access or credits once after payment](payment-fulfillment.md)
+[Payment lifecycle and receipt](https://0to1pay.com/docs/lifecycle) · [0to1pay OpenAPI reference](https://api.0to1pay.com/openapi.json) · [Python SDK](https://pypi.org/project/0to1pay/) · [Merchant Sandbox setup](https://0to1pay.com/merchant) · [Grant access or credits once after payment](payment-fulfillment.md)
 
 [Express example (ZIP)](https://0to1pay.com/examples/express.zip) · [FastAPI example (ZIP)](https://0to1pay.com/examples/fastapi.zip)

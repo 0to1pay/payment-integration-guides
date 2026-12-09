@@ -20,7 +20,7 @@ if payment_matches_order(payment, saved_order) and payment_is_eligible(payment):
     commit transaction
 ```
 
-The sample is pseudocode. `insert_grant_once` needs a database-backed uniqueness guarantee, and the credit entry must commit with the grant. Use a separate fulfillment action key for each distinct line item if one order grants multiple items.
+The sample is pseudocode. Back `insert_grant_once` with a database unique constraint and an insert that returns whether a row was added. A read followed by an unconditional insert can let concurrent webhook handlers both pass the check. Commit the credit entry with the grant. Use a separate fulfillment action key for each distinct line item if one order grants multiple items.
 
 ## Exercise the retry path
 
