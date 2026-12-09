@@ -24,6 +24,8 @@ The sample is pseudocode. Back `insert_grant_once` with a database unique constr
 
 ## Exercise the retry path
 
-Create a synthetic order for 10 credits and prepare an eligible payment event in a local test fixture. Deliver the event twice, then deliver an older event for the same order. The ledger should contain one 10-credit entry. Try a payload with an invalid signature and a payment belonging to another project. Both should leave the balance unchanged. For a download, assert that the entitlement belongs to the original purchasing account.
+Create a synthetic order for 10 credits and prepare an eligible payment event in a local test fixture. Deliver the event twice, then deliver an older event for the same order. The ledger should contain one 10-credit entry. Try a payload with an invalid signature and a payment belonging to another project. Both should leave the balance unchanged. For digital downloads, assert that the entitlement belongs to the original purchasing account. Keep the file in private storage and check the signed-in buyer’s stored entitlement before issuing a short-lived download URL. Test the same request from a different buyer.
 
 For 0to1pay, try the public flow with a **Sandbox test project**. Checkout sessions leave the delivery of your digital item or credit balance to your application. Consult the public OpenAPI reference for the payment decision, webhook event fields, and signature requirements. [0to1pay OpenAPI reference](https://api.0to1pay.com/openapi.json) · [Checkout sessions and payment status](checkout-sessions.md)
+
+[Payment reconciliation for hosted checkout](payment-reconciliation.md) · [Prepaid credit ledger replay example](prepaid-credits.md)

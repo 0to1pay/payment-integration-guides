@@ -10,7 +10,9 @@
 | --- | --- |
 | 정적 웹사이트·상점·앱에 구매 버튼 달기 | [웹사이트에 결제 링크 추가하기](guides/payment-links.ko.md) |
 | 주문마다 결제창을 만들고 상태 확인하기 | [서버에서 주문별 체크아웃 생성하고 조회하기](guides/checkout-sessions.ko.md) |
-| 웹훅이 다시 와도 이용권이나 크레딧 한 번만 지급하기 | [서명 웹훅을 확인하고 디지털 상품 지급하기](guides/payment-fulfillment.ko.md) |
+| 결제를 원래 주문과 대조하고 금액·자산 불일치를 처리하기 | [호스팅 체크아웃 주문과 결제 대사](guides/payment-reconciliation.ko.md) |
+| 웹훅이 다시 와도 다운로드 권한 한 번만 지급하기 | [서명 웹훅을 확인하고 디지털 상품 지급하기](guides/payment-fulfillment.ko.md) |
+| 선불 크레딧을 팔고 주문당 한 번 적립하기 | [호스팅 체크아웃으로 선불 크레딧 판매하기](guides/prepaid-credits.ko.md) |
 
 0to1pay 팀이 관리하는 가이드입니다. 일반적인 결제 연동 방식과 **0to1pay Sandbox** 예제를 담았습니다. Sandbox 구매자는 지갑과 테스트 토큰을 사용합니다. 구매자가 카드나 간편결제를 써야 한다면 해당 결제수단을 지원하는 링크부터 검토하세요.
 

@@ -10,7 +10,9 @@ Use payment links, hosted checkout sessions, and signed payment webhooks to sell
 | --- | --- |
 | Add a buy button to a static site, store, or app | [Add a payment link to any website](guides/payment-links.md) |
 | Create a hosted checkout for each order and check its status | [Create and track a checkout from any backend](guides/checkout-sessions.md) |
-| Grant access or credits once, even if a webhook is retried | [Fulfill digital orders after a signed webhook](guides/payment-fulfillment.md) |
+| Match a hosted checkout payment to the original order and review mismatches | [Payment reconciliation for hosted checkout](guides/payment-reconciliation.md) |
+| Implement idempotent fulfillment for digital downloads | [Fulfill digital orders after a signed webhook](guides/payment-fulfillment.md) |
+| Sell prepaid credits and record a single grant after a signed webhook | [Prepaid credits with a hosted checkout](guides/prepaid-credits.md) |
 
 These guides are maintained by 0to1pay. They include general payment integration patterns and examples using the **0to1pay Sandbox**, where buyers use a wallet and test tokens. Check how your buyers want to pay before choosing a provider. A card link is a better fit when buyers require card or local payment methods.
 

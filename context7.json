@@ -1,0 +1,6 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "0to1pay Payment Integration Guides",
+  "description": "Framework-neutral 0to1pay Sandbox guides for stablecoin payment links, hosted checkout via HTTP, payment reconciliation, signed webhooks, idempotent fulfillment, and prepaid credit grants.",
+  "folders": ["guides"]
+}
